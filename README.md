@@ -9,5 +9,6 @@
 **项目**
 
 - [ai-gamedev-kit](https://github.com/suizheyu/ai-gamedev-kit)：我的 AI 研发体系公开版。一份规则驱动 Claude Code / Cursor / Devin，多 Agent 分工，1595 条踩坑统计出的「踩坑变工具」方法论。
+- [roblox-agent-playtest](https://github.com/suizheyu/roblox-agent-playtest)：让 AI 改完 Roblox 代码后自己进 Studio 验收。一条命令装代码、开 Play、跑用例、出报告；附一个故意改坏的分支，演示它能抓到「只在客户端防住」的漏洞。
 
 **常用**：Luau / Roblox Studio · Python · Claude Code · Cursor · Devin · MCP
